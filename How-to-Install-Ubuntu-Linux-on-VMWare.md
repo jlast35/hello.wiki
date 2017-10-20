@@ -26,7 +26,7 @@
     * Select the "Installer disc image file (iso):" radio button.
     * Click "Browse", then browse to the Ubuntu ISO image you downloaded earlier, then click "Open"
     * Click "Next"
-    * Enter your name, the user name and password you would like to use, (remember them) then click "Next"
+    * Enter your name, the user name and password you would like to use, (you'll need to remember them later) then click "Next"
     * Enter a name for your VM and specify a drive location to install it to, then click "Next"
     * Enter the maximum disk size to use (you'll want at least 200 GB if you plan to do any serious development)
     * Select either to store the virtual disk as a single file or multiple files (doesn't matter much either way)
