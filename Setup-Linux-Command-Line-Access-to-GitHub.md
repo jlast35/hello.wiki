@@ -95,4 +95,4 @@ Connection to github.com closed.
 ```
 
 Congratulations!  
-You are now setup to work with command-line `git` to interact with (clone, push, pull, etc) remote repositories on GitHub!
+You are now setup to work with command-line `git` to interact with (clone, push, pull, etc) remote repositories hosted on GitHub!
