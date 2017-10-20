@@ -40,10 +40,5 @@
     * Click "Close"
     * Click "Finish"
   * Your VM will start up, and the Ubuntu installer should now run.
-
-
-
-
-
-
+  * After installation finishes (it should all be automatic), if successful, you should now be presented with a login prompt for your new Ubuntu VM.  Your login password will be the same one you specified during setup.
 
