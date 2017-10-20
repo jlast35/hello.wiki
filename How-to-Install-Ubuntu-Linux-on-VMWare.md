@@ -2,9 +2,9 @@
 
 ### Pre-requisites:
 * Desktop computer hardware
-* 2 GHz dual core or better 64-bit processor
-* At least 200 GB free space on an available SSD or hard drive
-* At least 8 GB RAM
+  * 2 GHz dual core or better 64-bit processor
+  * At least 200 GB free space on an available SSD or hard drive
+  * At least 8 GB RAM
 * OS = Windows 10
 * VMware Workstation 11 is already installed.  
 
