@@ -5,7 +5,7 @@
 * Log in with your password.
 
 ### Clean up your launch bar (the icon bar on the left).
-  * To remove an icon from the launcher, right-click the icon, and click "Unlock from Launcher".  
+  * To remove an icon from the launcher, right-click the icon, and click `Unlock from Launcher`.  
     * Remove the `Floppy Drive`, `Amazon`, `Ubuntu Software Center`, and the three `LibreOffice` icons from the launch bar.
 
 ### Put a command prompt terminal shortcut on the launch bar.
