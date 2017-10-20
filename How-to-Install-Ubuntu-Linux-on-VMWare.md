@@ -1,13 +1,14 @@
 ## How to Install Ubuntu on VMware Workstation 11
 
-Assumes:
-Desktop computer hardware
-2 GHz dual core or better 64-bit processor
-At least 200 GB free space on an available SSD or hard drive
-At least 8 GB RAM
-OS = Windows 10
-VMware Workstation 11 is already installed.
+### Pre-requisites:
+* Desktop computer hardware
+* 2 GHz dual core or better 64-bit processor
+* At least 200 GB free space on an available SSD or hard drive
+* At least 8 GB RAM
+* OS = Windows 10
+* VMware Workstation 11 is already installed.  
 
+### Getting an Ubuntu Installation ISO Image
 * First, you will need to download an ISO image of the latest Ubuntu version.
   * You can find recent releases of Ubuntu here:  http://releases.ubuntu.com
     * Click on the link for the release whose ISO image you wish to download.
@@ -16,6 +17,7 @@ VMware Workstation 11 is already installed.
     * Browse to a folder you would like to save the image in then click the "Save" button
       * You will need to remember where you saved this file later, so make note of it.
 
+### Creating a New VM and Installing Ubuntu
 * Launch VMware Workstation 11
 * Click the "Create a New Virtual Machine" button
   * This will launch a "Welcome to the New Virtual Machine Wizard"
