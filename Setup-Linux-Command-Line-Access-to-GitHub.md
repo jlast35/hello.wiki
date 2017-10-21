@@ -11,8 +11,7 @@
 ### Create a GitHub user account (if you don't already have one.) 
 (User accounts do not belong to organizations. You can join or leave as many organizations as you want, your account remains yours.)  
 
-* No self-respecting software developer should be without a `GitHub` account or not know how to use `git`.  
-**Period.**  
+**No self-respecting software developer should be without a `GitHub` account or not know how to use `git`. Period.**  
 
 Instructions for how to create a new GitHub user account:  
 https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration
