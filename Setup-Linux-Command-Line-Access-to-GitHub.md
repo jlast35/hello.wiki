@@ -34,6 +34,8 @@ sudo apt-get -y install pcregrep
 sudo apt-get -y install screen
 ```
 
+----
+
 ### Setup an SSH key for GitHub remote user authentication
 If you don't already have an SSH key for GitHub authentication, set that up now.  
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-linux  
@@ -97,6 +99,8 @@ Make sure the file permissions are correct:
 ```
 chmod 600 ~/.gitconfig
 ```
+
+----
 
 ### Test remote command-line authentication to GitHub
 ```
