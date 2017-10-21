@@ -1,11 +1,25 @@
 ## Setup Linux Command-Line Access to GitHub
 
+### Pre-requisites:
+* Have Ubuntu installed either as your primary OS or running on a VM
+* Have a web browser such as Firefox or Google Chrome installed
+* Be able to access the Linux command prompt
+* Know how to edit a file using `vim`
+
+----
+
 ### Create a GitHub user account (if you don't already have one.) 
 (User accounts do not belong to organizations. You can join or leave as many organizations as you want, your account remains yours.)  
+
+* No self-respecting software developer should be without a `GitHub` account or not know how to use `git`.  
+**Period.**  
+
 Instructions for how to create a new GitHub user account:  
 https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration
 
-### Login to your Ubuntu VM
+----
+
+### Login to Ubuntu
 
 ### Update your `apt` repository links
 `sudo apt-get update`
@@ -94,5 +108,5 @@ Hi _your-GitHub-user-name_! You've successfully authenticated, but GitHub does n
 Connection to github.com closed.
 ```
 
-Congratulations!  
+**Congratulations!**  
 You are now setup to work with command-line `git` to interact with (clone, push, pull, etc) remote repositories hosted on GitHub!
