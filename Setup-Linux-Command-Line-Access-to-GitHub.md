@@ -29,6 +29,11 @@ sudo apt-get -y install vim
 sudo apt-get -y install git
 sudo apt-get -y install ssh
 sudo apt-get -y install keychain
+
+# Needed for creating Debian packages that can install files to paths requiring root access
+sudo apt-get -y install fakeroot
+
+# Additional useful tools
 sudo apt-get -y install pcregrep
 sudo apt-get -y install screen
 ```
