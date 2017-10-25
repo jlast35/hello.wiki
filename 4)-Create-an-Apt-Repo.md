@@ -108,6 +108,7 @@ sudo a2ensite content
 sudo service apache2 restart
 ```
 In any live environment, you'd want to make sure your site security was much more locked down before making your site publicly accessible like this.
+
 ----
 
 ## Setup your `apt` repo
