@@ -69,7 +69,7 @@ Private and public keys will be created and added to key rings in `~/.gnupg`
   * (This is also required if you want to setup a remote web-accessible `Jenkins` server)  
 `sudo apt-get -y install apache2`
 
-### Add and enable your server site
+### Add and enable your `apt` repo server site
 ```
 sudo vim /etc/apache2/sites-available/content.conf
 #------------------------------------------------------
