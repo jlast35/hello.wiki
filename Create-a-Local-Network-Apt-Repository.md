@@ -1,4 +1,4 @@
-## How to Create a Local Apt Repository Using `reprepro`
+## How to Create a Local Netork Apt Repository Using `reprepro`
 
 ### You will need: 
 * A machine or VM  running Ubuntu 14 (instructions may vary for later versions) to act as server to host your `apt` package repo.
