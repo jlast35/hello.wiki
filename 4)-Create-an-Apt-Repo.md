@@ -7,7 +7,8 @@
 * `sudo` access to both machines
 * Access to restart the server machine.
 
-**DISCLAIMER: The following process may expose your network to security vulnerabilities. Use at your own risk.**  
+**DISCLAIMER: The following process may expose your network to security vulnerabilities.   
+Use at your own risk!**  
 
 ### On the server:
 
