@@ -11,7 +11,7 @@
 
 ----
 
-### Setup your `hostname`
+### Set your machine's `hostname`
 * Make sure your server hostname is setup properly with a fully-qualified domain name.
   * (This is important so that apache2 does not complain later on startup after installation)
 * Update `/etc/hosts`
@@ -31,7 +31,7 @@ sudo vim /etc/hostname
 
 * Restart your Ubuntu VM
 
-If you've done all of this right, now when you open a terminal window, your prompt should display as:  
+Now, when you open a terminal window, your prompt should display as:  
 `your_user_name@your_new_server_name:~$`
 
 ----
@@ -65,7 +65,7 @@ Private and public keys will be created and added to key rings in `~/.gnupg`
 ----
 
 ## Install a local `Apache` Web server
-* This will allow remote machines to access the repo on the server.
+* This allows other machines on your network to browse the `apt` repo on this server.  It also allows `apt` to be configured to be able to get files hosted on this site.
   * (This is also required if you want to setup a remote web-accessible `Jenkins` server)  
 `sudo apt-get -y install apache2`
 
@@ -185,7 +185,7 @@ reprepro includedeb <release_name> <path_to_debian_package>.deb
 
 ----
 
-Now that you've set your apt repo up locally, you'll want to make sure it is accessible from a client machine.
+Now that you've set your apt repo up locally, you'll want to make sure it is accessible from a client machine.  
 Export your public `gpg` key and make it downloadable from your site.  
 
 ```
