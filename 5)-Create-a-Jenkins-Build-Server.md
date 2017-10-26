@@ -60,3 +60,27 @@ sudo apt-get -y install jenkins
 
 ### Initial Setup and Configuration of Jenkins
 
+The Jenkins server starts running (on port 8080 by default) immediately after installation.  
+To interface with it, open a web browser, and go to:  
+```
+http://<your_Jenkins_server_ip>:8080
+```
+The first time you go to this page after installation, it will ask you for the initial admin password.  
+On the server machine:
+```
+sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+```
+If you attempt to paste the output of that command into the Jenkins "administrator password" field in your browser to unlock Jenkins, you should immediately note that your browser warns you against entering login information because **your connection to this site is not secure**.  This is because you have not yet configured Jenkins to use HTTPS and have not installed or configured an SSL/TLS trust certificate on your server.  
+
+So, we need to set that up before proceeding.  
+
+How to configure Apache and generate self-signed SSL/TLS certificates (browser will complain about self-signing):  
+https://mensfeld.pl/2013/06/jenkins-behind-apache-with-https-proxy-pass-with-ssl/  
+
+If you don't want the browser to complain about self-signed certificates, you'll need to obtain an SSL/TLS certificate from a Certificate Authority (CA). If you're setting up a commercial website, generally, you'd want to go with one of the main paid certificate providers.  If you're just setting up a site for limited or personal use, you can actually get free site certificates for limited use.  
+
+How to setup a free limited-use SSL/TLS site certificate:  
+https://letsencrypt.org/getting-started/  
+https://certbot.eff.org/#ubuntutrusty-apache
+
+
