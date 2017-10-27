@@ -74,13 +74,8 @@ If you attempt to paste the output of that command into the Jenkins "administrat
 
 So, we need to set that up before proceeding.  
 
-How to configure Apache and generate self-signed SSL/TLS certificates (browser will complain about self-signing):  
+How to configure Apache and generate *self-signed* SSL/TLS certificates:  
 https://mensfeld.pl/2013/06/jenkins-behind-apache-with-https-proxy-pass-with-ssl/  
 
-If you don't want the browser to complain about self-signed certificates, you'll need to obtain an SSL/TLS certificate from a Certificate Authority (CA). If you're setting up a commercial website, generally, you'd want to go with one of the main paid certificate providers.  If you're just setting up a site for limited or personal use, you can actually get free site certificates for limited use.  
-
-How to setup a free limited-use SSL/TLS site certificate:  
-https://letsencrypt.org/getting-started/  
-https://certbot.eff.org/#ubuntutrusty-apache
-
+**NOTE:** Your browser will complain that the certificate is self-signed, but since we are just using this on an internal network, we're not going to go through the hassle of getting and setting up a CA signed certificate (which you would normally need to pay for and requires you to have a publicly accessible domain name) - we're just going to tell the browser that we trust our own certificate and just add a security exception for this site.  Your SSL encrypted connection will still work fine - you just won't have a CA signature to verify your identity.  If you really need to make your site publicly accessible and stronger site authenticity verification is required, then you would have to go through all that extra hassle.
 
