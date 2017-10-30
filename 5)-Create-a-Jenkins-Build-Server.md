@@ -164,7 +164,9 @@ Unless you have specific plugin requirements (you can always add/remove plugins 
 
 After it finishes installing plugins, it will present you with a form to enter information to setup the administrator account.  Fill in the form and click `Save and Finish`  It should tell you setup is complete. Click `Start using Jenkins`  
 
-You now have a Jenkins automated build server setup. Now you just need to do any additional customization and configuration you may want, and start populating Jenkins with build jobs.
+You now have a Jenkins automated build server setup. Now you just need to do any additional customization and configuration you may want, and start populating Jenkins with build jobs.  
+
+Since you will want those jobs to build from your code on GitHub, you need to make it so that Jenkins can access your repository using SSH access to GitHub.  
 
 ### Add your GitHub credentials to Jenkins
 This requires a couple of things...  
