@@ -165,3 +165,17 @@ Unless you have specific plugin requirements (you can always add/remove plugins 
 After it finishes installing plugins, it will present you with a form to enter information to setup the administrator account.  Fill in the form and click `Save and Finish`  It should tell you setup is complete. Click `Start using Jenkins`  
 
 You now have a Jenkins automated build server setup. Now you just need to do any additional customization and configuration you may want, and start populating Jenkins with build jobs.
+
+### Add your GitHub credentials to Jenkins
+This requires a couple of things...  
+* On the server, copy your GitHub SSH key from your user folder (/home/_your_user_name/.ssh/) to the Jenkins user folder (/var/lib/jenkins/.ssh/) so that it will be available to Jenkins for authentication to GitHub.
+* Add the credential to Jenkins
+  * In your browser, in Jenkins, click on `Credentials -> System -> Global credentials (unrestricted) -> Add Credentials`
+    * In the `Kind` dropdown, select `SSH Username with private key`
+    * In `Username` enter your GitHub username 
+      * You may want to use a separate automation/IT GitHub account if you are creating a build server for an organization so that when you leave that organization, the keys required for the organization's build jobs don't also get revoked as part of your account when you leave.
+    * In `Private Key` select the radio button `From the Jenkins master ~/.ssh`
+    * Since this is a build automation key, it should be one without a `Passphrase`, so leave that blank.
+    * Leave the `ID` field blank.
+    * Enter a `Description` if you want to.
+    * Click `OK`
