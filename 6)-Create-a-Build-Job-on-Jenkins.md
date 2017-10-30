@@ -12,6 +12,7 @@
   * Under credentials, select the GitHub credentials you entered earlier as part of your Jenkins setup.
 * Under `Build Triggers` check build periodically.
   * For the `Schedule` enter `@midnight`
+    * There are many other options for triggering build jobs.  For this example, we're simply making it build nightly.
 * Under `Build` click `Add Build Step -> Execute Shell`
   * In the `Command` section, enter:
 ```
