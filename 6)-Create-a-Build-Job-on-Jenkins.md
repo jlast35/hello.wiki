@@ -34,3 +34,5 @@ path_to_your_project_subfolder/debian/*.deb
       * Click the red dot to see console output log from the build attempt, then fix whatever went wrong and retry.
 
 * If manual build was successful, your new build job should automatically build each night somewhere between midnight and 3AM.  
+
+* Next time you create a build job, if it's going to be mostly similar to one you created previously, you can save some time by using the `Copy from` option when you create a new build job. Enter the name of the job to copy from, and then just change the fields that differ.
