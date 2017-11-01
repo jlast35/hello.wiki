@@ -22,7 +22,7 @@ git clone git@github.com:jlast35/hello.git
 cd hello
 ```
 
-### Check your local repo state
+### Check the status of your local repo
 ```
 git status
 
