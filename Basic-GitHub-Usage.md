@@ -1,6 +1,8 @@
 ## Basic GitHub Usage
 
 ### Create a new repository
+Unless you want to use the GitHub API, there is no way to create a remote GitHub repo by command line only.
+
 * Go to your GitHub dashboard.  
   * Should be the first page that comes up when you go to www.github.com
   * Alternatively, you can type `gd` within GitHub as a keyboard shortcut to return to your dashboard.
