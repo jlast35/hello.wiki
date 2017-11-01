@@ -26,7 +26,8 @@ cd hello
 ```
 git status
 
-# If the folder you are in is not a git repository, the command will warn you about this
+# If the folder you are in is not a git repository, 
+# the command will warn you about this.
 # Otherwise, it will give you a summary of the repository state
 ```
 
@@ -70,6 +71,7 @@ git commit
 ### Check the commit history log
 ```
 git log
+
 # Note: Changes pushed by others to the remote repository will not appear here 
 # until you have pulled those changes to your local repository.
 ```
