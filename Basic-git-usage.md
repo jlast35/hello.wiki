@@ -1,5 +1,6 @@
 ## Basic `git` usage
-The most common `git` commands you'll likely use when contributing code to a repo.
+The most common `git` commands you'll likely use when contributing code to a repo.  
+Assumes you have already installed `git` and setup `GitHub` command line access.
 
 ### Basic Terminology:
 * **track** - To keep information about changes  
