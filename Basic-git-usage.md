@@ -11,9 +11,9 @@ The most common `git` commands you'll likely use when contributing code to a rep
 * **working directory** - the path on your computer where you are currently editing files
 * **stage** - to assemble a product in a preparatory area prior to deploying the finished product to its destination   
 * **staging area** - a preparatory location where a product is assembled prior to deployment as a finished product (in this case, a place where you prepare changes you intend to make to your repository)
-* **commit** - (verb) to cause an action to occur, or to transfer something to a new location (in this case, to send or effect your code changes on your local repository) Also frequently used as a (noun) in this context to indicate an instance of code change effected on the repository.
+* **commit** - (verb) to cause an action to occur, or to transfer something to a new location (in this case, to send or effect your code changes on your local repository) Also frequently used as a (noun) in this context to indicate an instance of a staged set of code changes effected on the repository.
 
-### Clone a repository
+### Clone a repo
 ```
 mkdir -p ~/projects
 cd projects
@@ -21,7 +21,7 @@ git clone git@github.com:jlast35/hello.git
 cd hello
 ```
 
-### Check your local repository state
+### Check your local repo state
 ```
 git status
 
@@ -39,7 +39,7 @@ git branch
 git checkout <branch_name>
 ```
 
-### Update your local repository with changes others may have pushed to the remote repository.
+### Update your local repo with changes others made to the remote repo.
 ```
 git pull
 ```
@@ -52,7 +52,7 @@ git add -A
 # to add all changed and unstaged files
 ```
 
-### Commit a set of staged changes
+### Commit a staged set of code changes
 ```
 git commit
 
@@ -66,7 +66,7 @@ git commit
 # and it also makes more sense when you are trying to debug what code change actions caused what results.
 ```
 
-### Check the log to see a history of what commits have been made to your local repository
+### Check the commit history log
 ```
 git log
 # Note: Changes pushed by others to the remote repository will not appear here 
