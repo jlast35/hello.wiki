@@ -17,6 +17,7 @@ Here are some common things you can do:
 * You can check the commit history of a selected branch, manage branches, set a different default branch.  
 * You can create new releases or tags.  
 * You can add labels to issues, assign issues, create and sort project milestones.  
+My best advice is to setup a test repo and just play around with the GitHub UI to get a feel for how it all works, and what you can do with it.  You can also find quite a few step-by-step guides and tutorials on specific aspects of GitHub by searching on Google.
 
 ### Shortcut keys
 On any page, you can type `?` to get context-specific shortcut keys that you can use from that page to navigate elsewhere.
