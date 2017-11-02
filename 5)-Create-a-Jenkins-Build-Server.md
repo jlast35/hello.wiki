@@ -36,6 +36,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.151-b12, mixed mode)
 (Yes, v1.8.0 is Java 8) Now you have Java 8 installed.  
 
 **Note:** You will also need to install Java 8 on any other machines you want Jenkins to use as a build slave.
+
 ----
 
 ### Install Jenkins
