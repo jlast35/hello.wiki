@@ -131,7 +131,7 @@ pub   2048R/1234ABCD 2017-10-25
 uid                  Your Name <username@domain.com>
 sub   2048R/ABCD1234 2017-10-25
 ```
-The `<key-id>` for this key would be: `F2495744`  
+The `<key-id>` for this key would be: `ABCD1234`  
 If you would just like to use the default `gpg` key, then your `<key-id>` below should just be `yes`
 
 ### Configure your `apt` repo
